@@ -1,4 +1,7 @@
 package excepciones;
 
-public class CostoExcedidoException {
+public class CostoExcedidoException extends Exception {
+    public CostoExcedidoException(String mensaje) {
+        super(mensaje);
+    }
 }
